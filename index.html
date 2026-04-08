@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极简美学计算器 - 现代设计</title>
+    <meta name="description" content="一个具有现代美学设计的极简网页计算器，支持基础加减乘除运算。">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 背景装饰球 -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="calculator">
+        <!-- 显示屏区域 -->
+        <section class="display">
+            <div data-previous-operand class="previous-operand"></div>
+            <div data-current-operand class="current-operand">0</div>
+        </section>
+
+        <!-- 按钮网格 -->
+        <section class="buttons">
+            <button data-all-clear class="span-two btn-ac">AC</button>
+            <button data-delete class="btn-del">DEL</button>
+            <button data-operation class="operator">÷</button>
+            
+            <button data-number>7</button>
+            <button data-number>8</button>
+            <button data-number>9</button>
+            <button data-operation class="operator">×</button>
+            
+            <button data-number>4</button>
+            <button data-number>5</button>
+            <button data-number>6</button>
+            <button data-operation class="operator">+</button>
+            
+            <button data-number>1</button>
+            <button data-number>2</button>
+            <button data-number>3</button>
+            <button data-operation class="operator">-</button>
+            
+            <button data-number>.</button>
+            <button data-number>0</button>
+            <button data-equals class="span-two btn-equals">=</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
